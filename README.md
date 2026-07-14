@@ -1,10 +1,32 @@
 # Adhisree Paul Portfolio
 
-Static portfolio site for Adhisree Paul.
+Static recruiter-ready portfolio for Adhisree Paul, designed as an AI engineering workspace.
 
-Open `index.html` in a browser to view it. The site uses:
+## Run Locally
 
-- `index.html` for content
-- `styles.css` for layout and theme
-- `script.js` for the interactive profile views, project rendering, and terminal commands
-- `assets/` for the avatar image and resume PDF
+Open directly:
+
+```powershell
+cd "C:\Users\ADHISREE\Documents\Portfolio"
+start index.html
+```
+
+Or serve locally:
+
+```powershell
+cd "C:\Users\ADHISREE\Documents\Portfolio"
+python -m http.server 8000
+```
+
+Then visit `http://localhost:8000`.
+
+## Structure
+
+- `index.html` - semantic page content, metadata, JSON-LD
+- `styles.css` - responsive visual system
+- `script.js` - project data, filters, command palette
+- `assets/` - avatar, favicon, and current resume PDF
+
+## Deployment
+
+The site is plain HTML/CSS/JS and is compatible with Vercel static deployment.
